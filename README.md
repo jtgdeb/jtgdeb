@@ -38,7 +38,6 @@ activity but not the code.
 
 - **BaaS**: identity verification platform: API, face and document engines, web
   console and mobile, with a public React SDK ([baas-id/react](https://github.com/baas-id/react)).
-- **Sastrex Intake**: document hand-over by upload, API or SFTP.
 - **Document reading**: structured data read from scanned forms.
 
 ## Education and civic technology
@@ -55,7 +54,6 @@ activity but not the code.
 ## Other products
 
 - **Snappy**: a receipt photo booth: Flutter kiosk app, customer panel and API.
-- **SquadXI**: soccer club management.
 - **QR Access**, **Summarize Me**, **Remote Freedom Connect**, and reusable
   architecture templates for web, app and mobile.
 
